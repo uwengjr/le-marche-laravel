@@ -143,7 +143,7 @@ Database MySQL (`le_marche`) terdiri dari tabel autentikasi `users` serta **4 ta
 
 1. **Clone repository ini ke komputer lokal:**
    ```bash
-   git clone [https://github.com/USERNAME_KAMU/le-marche-laravel.git](https://github.com/uwengjr/le-marche-laravel.git)
+   git clone [https://github.com/uwengjr/le-marche-laravel.git](https://github.com/uwengjr/le-marche-laravel.git)
    cd le-marche-laravel
    ```
 
@@ -199,5 +199,5 @@ Database MySQL (`le_marche`) terdiri dari tabel autentikasi `users` serta **4 ta
 
 ## Anggota Kelompok
 
-1. **Rafli Zeirofi Pohan** — `[10124025]` (Peran: Backend, Database & Autentikasi)
-2. **Daffa Rizky Ramadhan** — `[10124475]` (Peran: Frontend Blade, UI/UX & CRUD Views)
+1. **Rafli Zeirofi Pohan** — `10124025` (Peran: Backend, Database & Autentikasi)
+2. **Daffa Rizky Ramadhan** — `10124475` (Peran: Frontend Blade, UI/UX & CRUD Views)
